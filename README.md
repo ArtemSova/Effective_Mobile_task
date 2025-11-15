@@ -48,9 +48,9 @@
 
 ### Примеры подтверждения адреса Email.
 ##### Пример самого письма.
-![SMTP](screenshots/confim_email_1.png)
+![SMTP](screenshots/confirm_email_1.png)
 ##### Технический ответ успешного подтверждения адреса Email.
-![SMTP](screenshots/confim_email_2.png)
+![SMTP](screenshots/confirm_email_2.png)
 
 ## Возможности бэкэнд приложения.
 ### В дальнейшем, на базе данной реализации можно легко расширить функционал бэкэнда.
